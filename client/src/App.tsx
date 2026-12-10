@@ -1,5 +1,4 @@
-import { useState, useEffect } from 'react';
-import ChatWidget from './components/ChatWidget';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import CookieConsent from './components/CookieConsent';
 import MobileBottomNav from './components/MobileBottomNav';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
@@ -8,25 +7,41 @@ import { AuthProvider } from './context/AuthContext';
 import { GoogleOAuthProvider } from '@react-oauth/google';
 import { Routes, Route, useNavigate } from 'react-router-dom';
 import HomePage from './pages/HomePage';
-import FlightsPage from './pages/FlightsPage';
-import AuthPage from './pages/AuthPage';
-import MyTripsPage from './pages/MyTripsPage';
-import FlightBookingPage from './pages/FlightBookingPage';
-import FlightAddonsPage from './pages/FlightAddonsPage';
-import FlightPaymentPage from './pages/FlightPaymentPage';
-import PaymentSuccessPage from './pages/PaymentSuccessPage';
-import PaymentCancelPage from './pages/PaymentCancelPage';
-import HotelsPage from './pages/HotelsPage';
-import MulticityPage from './pages/MulticityPage';
-import MulticityResultsPage from './pages/MulticityResultsPage';
-import EditProfilePage from './pages/EditProfilePage';
-import LoyaltyDashboard from './pages/LoyaltyDashboard';
-import FlightAlertsPage from './pages/FlightAlertsPage';
-import AdminPanel from './pages/AdminPanel';
-import FareSelectPage from './pages/FareSelectPage';
-import TravelQuizPage from './pages/TravelQuizPage';
-import CollectionsPage from './pages/CollectionsPage';
-import SharedCollectionView from './pages/SharedCollectionView';
+
+/* Route-level code splitting — only the landing page ships in the entry chunk,
+   every other route (and its heavy deps like jspdf / html2canvas) loads on demand. */
+const FlightsPage = lazy(() => import('./pages/FlightsPage'));
+const AuthPage = lazy(() => import('./pages/AuthPage'));
+const MyTripsPage = lazy(() => import('./pages/MyTripsPage'));
+const FlightBookingPage = lazy(() => import('./pages/FlightBookingPage'));
+const FlightAddonsPage = lazy(() => import('./pages/FlightAddonsPage'));
+const FlightPaymentPage = lazy(() => import('./pages/FlightPaymentPage'));
+const PaymentSuccessPage = lazy(() => import('./pages/PaymentSuccessPage'));
+const PaymentCancelPage = lazy(() => import('./pages/PaymentCancelPage'));
+const HotelsPage = lazy(() => import('./pages/HotelsPage'));
+const MulticityPage = lazy(() => import('./pages/MulticityPage'));
+const MulticityResultsPage = lazy(() => import('./pages/MulticityResultsPage'));
+const EditProfilePage = lazy(() => import('./pages/EditProfilePage'));
+const LoyaltyDashboard = lazy(() => import('./pages/LoyaltyDashboard'));
+const FlightAlertsPage = lazy(() => import('./pages/FlightAlertsPage'));
+const AdminPanel = lazy(() => import('./pages/AdminPanel'));
+const FareSelectPage = lazy(() => import('./pages/FareSelectPage'));
+const TravelQuizPage = lazy(() => import('./pages/TravelQuizPage'));
+const CollectionsPage = lazy(() => import('./pages/CollectionsPage'));
+const SharedCollectionView = lazy(() => import('./pages/SharedCollectionView'));
+/* Floating widget — keeps framer-motion out of the first-load bundle */
+const ChatWidget = lazy(() => import('./components/ChatWidget'));
+
+/* Shown only while a lazily-loaded route chunk is in flight */
+function RouteFallback() {
+  return (
+    <div className="min-h-screen bg-[#021A14] flex items-center justify-center">
+      <div className="w-40 h-1 bg-white/10 rounded-full overflow-hidden">
+        <div className="h-full bg-cl-yellow rounded-full w-1/2 animate-shimmer" />
+      </div>
+    </div>
+  );
+}
 
 /* ── 404 Page ── */
 function NotFoundPage() {
@@ -104,37 +119,41 @@ export default function App() {
             </div>
           </div>
         )}
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/flights" element={<FlightsPage />} />
-          <Route path="/fare-select" element={<FareSelectPage />} />
-          <Route path="/book" element={<FlightBookingPage />} />
-          <Route path="/addons" element={<FlightAddonsPage />} />
-          <Route path="/payment" element={<FlightPaymentPage />} />
-          <Route path="/payment-success" element={<PaymentSuccessPage />} />
-          <Route path="/payment-cancel" element={<PaymentCancelPage />} />
-          <Route path="/hotels" element={<HotelsPage />} />
-          <Route path="/multicity" element={<MulticityPage />} />
-          <Route path="/multicity-results" element={<MulticityResultsPage />} />
-          <Route path="/auth" element={<AuthPage />} />
-          <Route path="/travel-quiz" element={<TravelQuizPage />} />
-          <Route path="/my-trips" element={<MyTripsPage />} />
-          <Route path="/profile" element={<EditProfilePage />} />
-          <Route path="/loyalty" element={<LoyaltyDashboard />} />
-          <Route path="/flight-alerts" element={<FlightAlertsPage />} />
-          <Route path="/collections" element={<CollectionsPage />} />
-          <Route path="/collections/shared/:shareId" element={<SharedCollectionView />} />
-          <Route path="/admin" element={<AdminPanel />} />
-          <Route path="*" element={<NotFoundPage />} />
-        </Routes>
+          <Suspense fallback={<RouteFallback />}>
+            <Routes>
+              <Route path="/" element={<HomePage />} />
+              <Route path="/flights" element={<FlightsPage />} />
+              <Route path="/fare-select" element={<FareSelectPage />} />
+              <Route path="/book" element={<FlightBookingPage />} />
+              <Route path="/addons" element={<FlightAddonsPage />} />
+              <Route path="/payment" element={<FlightPaymentPage />} />
+              <Route path="/payment-success" element={<PaymentSuccessPage />} />
+              <Route path="/payment-cancel" element={<PaymentCancelPage />} />
+              <Route path="/hotels" element={<HotelsPage />} />
+              <Route path="/multicity" element={<MulticityPage />} />
+              <Route path="/multicity-results" element={<MulticityResultsPage />} />
+              <Route path="/auth" element={<AuthPage />} />
+              <Route path="/travel-quiz" element={<TravelQuizPage />} />
+              <Route path="/my-trips" element={<MyTripsPage />} />
+              <Route path="/profile" element={<EditProfilePage />} />
+              <Route path="/loyalty" element={<LoyaltyDashboard />} />
+              <Route path="/flight-alerts" element={<FlightAlertsPage />} />
+              <Route path="/collections" element={<CollectionsPage />} />
+              <Route path="/collections/shared/:shareId" element={<SharedCollectionView />} />
+              <Route path="/admin" element={<AdminPanel />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Routes>
+          </Suspense>
         {/* Mobile Bottom Navigation */}
         <MobileBottomNav />
         {/* GDPR Cookie Consent */}
         <CookieConsent />
         {/* Floating AI Chat (bottom-right) global for all pages */}
         <div className="fixed bottom-6 right-6 z-50 md:bottom-6 bottom-20">
-          <ChatWidget />
-          </div>
+          <Suspense fallback={null}>
+            <ChatWidget />
+          </Suspense>
+        </div>
           </ErrorBoundary>
         </AuthProvider>
       </QueryClientProvider>
