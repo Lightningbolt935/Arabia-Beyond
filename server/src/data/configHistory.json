@@ -1,0 +1,537 @@
+{
+  "snapshots": [
+    {
+      "id": "snap_mqpeerjp",
+      "timestamp": "2026-06-22T15:56:48.757Z",
+      "actor": "admin",
+      "configType": "commission",
+      "snapshot": {
+        "flatMarkup": 10,
+        "routeMarkups": [
+          {
+            "origin": "LHR",
+            "destination": "DXB",
+            "markup": 25
+          },
+          {
+            "origin": "LHR",
+            "destination": "JFK",
+            "markup": 20
+          },
+          {
+            "origin": "LHR",
+            "destination": "DEL",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "BOM",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "IST",
+            "markup": 12
+          },
+          {
+            "origin": "LGW",
+            "destination": "DXB",
+            "markup": 22
+          },
+          {
+            "origin": "MAN",
+            "destination": "DXB",
+            "markup": 20
+          }
+        ],
+        "carrierMarkups": [
+          {
+            "carrier": "EK",
+            "markup": 15
+          },
+          {
+            "carrier": "BA",
+            "markup": 12
+          },
+          {
+            "carrier": "QR",
+            "markup": 14
+          },
+          {
+            "carrier": "AI",
+            "markup": 8
+          },
+          {
+            "carrier": "LH",
+            "markup": 10
+          },
+          {
+            "carrier": "AF",
+            "markup": 10
+          }
+        ],
+        "externalApiEnabled": true
+      },
+      "description": "Added route MAA→BOM"
+    },
+    {
+      "id": "snap_mqpeeh8w",
+      "timestamp": "2026-06-22T15:56:35.408Z",
+      "actor": "admin",
+      "configType": "commission",
+      "snapshot": {
+        "flatMarkup": 10,
+        "routeMarkups": [
+          {
+            "origin": "LHR",
+            "destination": "DXB",
+            "markup": 25
+          },
+          {
+            "origin": "LHR",
+            "destination": "JFK",
+            "markup": 20
+          },
+          {
+            "origin": "LHR",
+            "destination": "DEL",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "BOM",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "IST",
+            "markup": 12
+          },
+          {
+            "origin": "LGW",
+            "destination": "DXB",
+            "markup": 22
+          },
+          {
+            "origin": "MAN",
+            "destination": "DXB",
+            "markup": 20
+          },
+          {
+            "origin": "MAA",
+            "destination": "BOM",
+            "markup": 2
+          }
+        ],
+        "carrierMarkups": [
+          {
+            "carrier": "EK",
+            "markup": 15
+          },
+          {
+            "carrier": "BA",
+            "markup": 12
+          },
+          {
+            "carrier": "QR",
+            "markup": 14
+          },
+          {
+            "carrier": "AI",
+            "markup": 8
+          },
+          {
+            "carrier": "LH",
+            "markup": 10
+          },
+          {
+            "carrier": "AF",
+            "markup": 10
+          }
+        ],
+        "externalApiEnabled": true
+      },
+      "description": "Removed route markup"
+    },
+    {
+      "id": "snap_mqpebpsd",
+      "timestamp": "2026-06-22T15:54:26.509Z",
+      "actor": "admin",
+      "configType": "commission",
+      "snapshot": {
+        "flatMarkup": 10,
+        "routeMarkups": [
+          {
+            "origin": "LHR",
+            "destination": "DXB",
+            "markup": 25
+          },
+          {
+            "origin": "LHR",
+            "destination": "JFK",
+            "markup": 20
+          },
+          {
+            "origin": "LHR",
+            "destination": "DEL",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "BOM",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "IST",
+            "markup": 12
+          },
+          {
+            "origin": "LGW",
+            "destination": "DXB",
+            "markup": 22
+          },
+          {
+            "origin": "MAN",
+            "destination": "DXB",
+            "markup": 20
+          }
+        ],
+        "carrierMarkups": [
+          {
+            "carrier": "EK",
+            "markup": 15
+          },
+          {
+            "carrier": "BA",
+            "markup": 12
+          },
+          {
+            "carrier": "QR",
+            "markup": 14
+          },
+          {
+            "carrier": "AI",
+            "markup": 8
+          },
+          {
+            "carrier": "LH",
+            "markup": 10
+          },
+          {
+            "carrier": "AF",
+            "markup": 10
+          }
+        ],
+        "externalApiEnabled": true
+      },
+      "description": "Added route MAA→BOM"
+    },
+    {
+      "id": "snap_mqpebipz",
+      "timestamp": "2026-06-22T15:54:17.351Z",
+      "actor": "admin",
+      "configType": "commission",
+      "snapshot": {
+        "flatMarkup": 10,
+        "routeMarkups": [
+          {
+            "origin": "LHR",
+            "destination": "DXB",
+            "markup": 25
+          },
+          {
+            "origin": "LHR",
+            "destination": "JFK",
+            "markup": 20
+          },
+          {
+            "origin": "LHR",
+            "destination": "DEL",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "BOM",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "IST",
+            "markup": 12
+          },
+          {
+            "origin": "LGW",
+            "destination": "DXB",
+            "markup": 22
+          },
+          {
+            "origin": "MAN",
+            "destination": "DXB",
+            "markup": 20
+          },
+          {
+            "origin": "MAA",
+            "destination": "BOM",
+            "markup": 15
+          }
+        ],
+        "carrierMarkups": [
+          {
+            "carrier": "EK",
+            "markup": 15
+          },
+          {
+            "carrier": "BA",
+            "markup": 12
+          },
+          {
+            "carrier": "QR",
+            "markup": 14
+          },
+          {
+            "carrier": "AI",
+            "markup": 8
+          },
+          {
+            "carrier": "LH",
+            "markup": 10
+          },
+          {
+            "carrier": "AF",
+            "markup": 10
+          }
+        ],
+        "externalApiEnabled": true
+      },
+      "description": "Removed route markup"
+    },
+    {
+      "id": "snap_mqpe9yc5",
+      "timestamp": "2026-06-22T15:53:04.277Z",
+      "actor": "admin",
+      "configType": "commission",
+      "snapshot": {
+        "flatMarkup": 10,
+        "routeMarkups": [
+          {
+            "origin": "LHR",
+            "destination": "DXB",
+            "markup": 25
+          },
+          {
+            "origin": "LHR",
+            "destination": "JFK",
+            "markup": 20
+          },
+          {
+            "origin": "LHR",
+            "destination": "DEL",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "BOM",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "IST",
+            "markup": 12
+          },
+          {
+            "origin": "LGW",
+            "destination": "DXB",
+            "markup": 22
+          },
+          {
+            "origin": "MAN",
+            "destination": "DXB",
+            "markup": 20
+          }
+        ],
+        "carrierMarkups": [
+          {
+            "carrier": "EK",
+            "markup": 15
+          },
+          {
+            "carrier": "BA",
+            "markup": 12
+          },
+          {
+            "carrier": "QR",
+            "markup": 14
+          },
+          {
+            "carrier": "AI",
+            "markup": 8
+          },
+          {
+            "carrier": "LH",
+            "markup": 10
+          },
+          {
+            "carrier": "AF",
+            "markup": 10
+          }
+        ],
+        "externalApiEnabled": true
+      },
+      "description": "Added route MAA→BOM"
+    },
+    {
+      "id": "snap_mqpe9m6y",
+      "timestamp": "2026-06-22T15:52:48.538Z",
+      "actor": "admin",
+      "configType": "commission",
+      "snapshot": {
+        "flatMarkup": 10,
+        "routeMarkups": [
+          {
+            "origin": "LHR",
+            "destination": "DXB",
+            "markup": 25
+          },
+          {
+            "origin": "LHR",
+            "destination": "JFK",
+            "markup": 20
+          },
+          {
+            "origin": "LHR",
+            "destination": "DEL",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "BOM",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "IST",
+            "markup": 12
+          },
+          {
+            "origin": "LGW",
+            "destination": "DXB",
+            "markup": 22
+          },
+          {
+            "origin": "MAN",
+            "destination": "DXB",
+            "markup": 20
+          },
+          {
+            "origin": "MAA",
+            "destination": "BOM",
+            "markup": 5
+          }
+        ],
+        "carrierMarkups": [
+          {
+            "carrier": "EK",
+            "markup": 15
+          },
+          {
+            "carrier": "BA",
+            "markup": 12
+          },
+          {
+            "carrier": "QR",
+            "markup": 14
+          },
+          {
+            "carrier": "AI",
+            "markup": 8
+          },
+          {
+            "carrier": "LH",
+            "markup": 10
+          },
+          {
+            "carrier": "AF",
+            "markup": 10
+          }
+        ],
+        "externalApiEnabled": true
+      },
+      "description": "Removed route markup"
+    },
+    {
+      "id": "snap_mqpdig53",
+      "timestamp": "2026-06-22T15:31:40.983Z",
+      "actor": "admin",
+      "configType": "commission",
+      "snapshot": {
+        "flatMarkup": 10,
+        "routeMarkups": [
+          {
+            "origin": "LHR",
+            "destination": "DXB",
+            "markup": 25
+          },
+          {
+            "origin": "LHR",
+            "destination": "JFK",
+            "markup": 20
+          },
+          {
+            "origin": "LHR",
+            "destination": "DEL",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "BOM",
+            "markup": 18
+          },
+          {
+            "origin": "LHR",
+            "destination": "IST",
+            "markup": 12
+          },
+          {
+            "origin": "LGW",
+            "destination": "DXB",
+            "markup": 22
+          },
+          {
+            "origin": "MAN",
+            "destination": "DXB",
+            "markup": 20
+          }
+        ],
+        "carrierMarkups": [
+          {
+            "carrier": "EK",
+            "markup": 15
+          },
+          {
+            "carrier": "BA",
+            "markup": 12
+          },
+          {
+            "carrier": "QR",
+            "markup": 14
+          },
+          {
+            "carrier": "AI",
+            "markup": 8
+          },
+          {
+            "carrier": "LH",
+            "markup": 10
+          },
+          {
+            "carrier": "AF",
+            "markup": 10
+          }
+        ],
+        "externalApiEnabled": true
+      },
+      "description": "Added route MAA→BOM"
+    }
+  ]
+}

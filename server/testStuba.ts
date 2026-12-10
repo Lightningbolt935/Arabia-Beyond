@@ -1,0 +1,1 @@
+import { searchStubaHotels } from './src/services/stubaService'; searchStubaHotels({destination: 'London', checkIn: '2026-05-01', checkOut: '2026-05-05', rooms: 1}).then(console.log).catch(console.error);  

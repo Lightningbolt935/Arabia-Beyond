@@ -1,0 +1,72 @@
+{
+  "flatMarkup": 10,
+  "routeMarkups": [
+    {
+      "origin": "LHR",
+      "destination": "DXB",
+      "markup": 25
+    },
+    {
+      "origin": "LHR",
+      "destination": "JFK",
+      "markup": 20
+    },
+    {
+      "origin": "LHR",
+      "destination": "DEL",
+      "markup": 18
+    },
+    {
+      "origin": "LHR",
+      "destination": "BOM",
+      "markup": 18
+    },
+    {
+      "origin": "LHR",
+      "destination": "IST",
+      "markup": 12
+    },
+    {
+      "origin": "LGW",
+      "destination": "DXB",
+      "markup": 22
+    },
+    {
+      "origin": "MAN",
+      "destination": "DXB",
+      "markup": 20
+    },
+    {
+      "origin": "MAA",
+      "destination": "BOM",
+      "markup": 12
+    }
+  ],
+  "carrierMarkups": [
+    {
+      "carrier": "EK",
+      "markup": 15
+    },
+    {
+      "carrier": "BA",
+      "markup": 12
+    },
+    {
+      "carrier": "QR",
+      "markup": 14
+    },
+    {
+      "carrier": "AI",
+      "markup": 8
+    },
+    {
+      "carrier": "LH",
+      "markup": 10
+    },
+    {
+      "carrier": "AF",
+      "markup": 10
+    }
+  ],
+  "externalApiEnabled": true
+}

@@ -1,0 +1,51 @@
+name: Build and Deploy to Azure App Service
+
+on:
+  workflow_dispatch:
+
+env:
+  AZURE_WEBAPP_NAME: cltp-ebg2d5f2cjekf8g7 
+  NODE_VERSION: '20.x'
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+
+      - name: Build Frontend (Vite)
+        run: |
+          cd client
+          npm install
+          npm run build
+
+      - name: Build Backend (TypeScript)
+        run: |
+          cd server
+          npm install
+          npm run build
+
+      - name: Prepare Deployment Package
+        run: |
+          # Ensure the server's public directory is fresh
+          rm -rf server/public
+          mkdir -p server/public
+          # Vite outputs to 'dist', copy those files to the server's public folder
+          cp -r client/dist/* server/public/
+          # Explicitly zip the server directory
+          cd server
+          zip -r ../release.zip .
+
+      - name: Deploy to Azure Web App
+        uses: azure/webapps-deploy@v2
+        with:
+          app-name: ${{ env.AZURE_WEBAPP_NAME }}
+          publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
+          package: release.zip

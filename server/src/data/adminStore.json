@@ -1,0 +1,483 @@
+{
+  "topPicks": [
+    {
+      "id": "tp_1",
+      "destination": "New York City",
+      "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&q=80&w=800",
+      "type": "Round Trip",
+      "dates": "12 Sep - 24 Sep",
+      "price": "SAR 1,640",
+      "airline": "Virgin Atlantic",
+      "priority": 1,
+      "enabled": true,
+      "createdAt": "2026-03-01T00:00:00Z",
+      "updatedAt": "2026-03-01T00:00:00Z"
+    },
+    {
+      "id": "tp_2",
+      "destination": "Rome",
+      "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&q=80&w=800",
+      "type": "One Way",
+      "dates": "05 Oct",
+      "price": "SAR 1,190",
+      "airline": "Ryanair",
+      "priority": 2,
+      "enabled": true,
+      "createdAt": "2026-03-01T00:00:00Z",
+      "updatedAt": "2026-03-01T00:00:00Z"
+    },
+    {
+      "id": "tp_3",
+      "destination": "Bangkok",
+      "image": "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&q=80&w=800",
+      "type": "Round Trip",
+      "dates": "10 Nov - 25 Nov",
+      "price": "SAR 1,950",
+      "airline": "Emirates",
+      "priority": 3,
+      "enabled": true,
+      "createdAt": "2026-03-01T00:00:00Z",
+      "updatedAt": "2026-03-01T00:00:00Z"
+    }
+  ],
+  "featureFlags": {
+    "loyalty_program": {
+      "key": "loyalty_program",
+      "description": "Enable the loyalty points program for customers",
+      "enabled": true,
+      "updatedAt": "2026-03-01T00:00:00Z",
+      "updatedBy": "system"
+    },
+    "flight_alerts": {
+      "key": "flight_alerts",
+      "description": "Enable flight delay & schedule change email alerts",
+      "enabled": true,
+      "updatedAt": "2026-03-01T00:00:00Z",
+      "updatedBy": "system"
+    },
+    "otp_verification": {
+      "key": "otp_verification",
+      "description": "Require OTP verification for email and phone during booking",
+      "enabled": true,
+      "updatedAt": "2026-03-01T00:00:00Z",
+      "updatedBy": "system"
+    },
+    "ai_assistant": {
+      "key": "ai_assistant",
+      "description": "Enable the AI chatbot assistant",
+      "enabled": true,
+      "updatedAt": "2026-03-01T00:00:00Z",
+      "updatedBy": "system"
+    },
+    "hotel_search": {
+      "key": "hotel_search",
+      "description": "Enable hotel search functionality",
+      "enabled": true,
+      "updatedAt": "2026-03-01T00:00:00Z",
+      "updatedBy": "system"
+    },
+    "multicity_booking": {
+      "key": "multicity_booking",
+      "description": "Allow multi-city flight bookings",
+      "enabled": true,
+      "updatedAt": "2026-03-01T00:00:00Z",
+      "updatedBy": "system"
+    },
+    "promo_codes": {
+      "key": "promo_codes",
+      "description": "Enable promotional code discounts",
+      "enabled": false,
+      "updatedAt": "2026-03-01T00:00:00Z",
+      "updatedBy": "system"
+    },
+    "dark_mode": {
+      "key": "dark_mode",
+      "description": "Enable dark mode theme for users",
+      "enabled": false,
+      "updatedAt": "2026-03-01T00:00:00Z",
+      "updatedBy": "system"
+    }
+  },
+  "auditLogs": [
+    {
+      "id": "log_mqpheftq",
+      "timestamp": "2026-06-22T17:20:32.414Z",
+      "actor": "system",
+      "action": "ticket_queued",
+      "target": "4JN11969V0363110C",
+      "details": "Booking enqueued. Issuance at: 2026-06-26T17:20:32.412Z",
+      "level": "info"
+    },
+    {
+      "id": "log_mqph7c23",
+      "timestamp": "2026-06-22T17:15:00.939Z",
+      "actor": "system",
+      "action": "ticket_issued",
+      "target": "106760328Y5359237",
+      "details": "PNR 0NVKUL issued for queue entry tq_mqph740l_95efo",
+      "level": "info"
+    },
+    {
+      "id": "log_mqph740r",
+      "timestamp": "2026-06-22T17:14:50.523Z",
+      "actor": "system",
+      "action": "ticket_queued",
+      "target": "106760328Y5359237",
+      "details": "Booking enqueued. Issuance at: 2026-06-22T17:14:51.516Z",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpeeraj",
+      "timestamp": "2026-06-22T15:56:48.427Z",
+      "actor": "admin",
+      "action": "commission_config_updated",
+      "target": "commission",
+      "details": "Commission config updated. Flat: $10, Routes: 8, Carriers: 6",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpeeh1p",
+      "timestamp": "2026-06-22T15:56:35.149Z",
+      "actor": "admin",
+      "action": "commission_config_updated",
+      "target": "commission",
+      "details": "Commission config updated. Flat: $10, Routes: 7, Carriers: 6",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpebpji",
+      "timestamp": "2026-06-22T15:54:26.190Z",
+      "actor": "admin",
+      "action": "commission_config_updated",
+      "target": "commission",
+      "details": "Commission config updated. Flat: $10, Routes: 8, Carriers: 6",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpebiio",
+      "timestamp": "2026-06-22T15:54:17.088Z",
+      "actor": "admin",
+      "action": "commission_config_updated",
+      "target": "commission",
+      "details": "Commission config updated. Flat: $10, Routes: 7, Carriers: 6",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpe9y30",
+      "timestamp": "2026-06-22T15:53:03.948Z",
+      "actor": "admin",
+      "action": "commission_config_updated",
+      "target": "commission",
+      "details": "Commission config updated. Flat: $10, Routes: 8, Carriers: 6",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpe9lxl",
+      "timestamp": "2026-06-22T15:52:48.201Z",
+      "actor": "admin",
+      "action": "commission_config_updated",
+      "target": "commission",
+      "details": "Commission config updated. Flat: $10, Routes: 7, Carriers: 6",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpdneu8",
+      "timestamp": "2026-06-22T15:35:32.576Z",
+      "actor": "admin",
+      "action": "login_success",
+      "target": "admin_auth",
+      "details": "Admin logged in",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpdn412",
+      "timestamp": "2026-06-22T15:35:18.566Z",
+      "actor": "admin",
+      "action": "login_failed",
+      "target": "admin_auth",
+      "details": "Failed login attempt for \"admin\"",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpdmwl3",
+      "timestamp": "2026-06-22T15:35:08.919Z",
+      "actor": "sahaysnehil77@gmail.com",
+      "action": "login_failed",
+      "target": "admin_auth",
+      "details": "Failed login attempt for \"sahaysnehil77@gmail.com\"",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpdmvtg",
+      "timestamp": "2026-06-22T15:35:07.924Z",
+      "actor": "sahaysnehil77@gmail.com",
+      "action": "login_failed",
+      "target": "admin_auth",
+      "details": "Failed login attempt for \"sahaysnehil77@gmail.com\"",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpdj7le",
+      "timestamp": "2026-06-22T15:32:16.562Z",
+      "actor": "admin",
+      "action": "logout",
+      "target": "admin_auth",
+      "details": "Admin logged out",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpdig4j",
+      "timestamp": "2026-06-22T15:31:40.963Z",
+      "actor": "admin",
+      "action": "commission_config_updated",
+      "target": "commission",
+      "details": "Commission config updated. Flat: $10, Routes: 8, Carriers: 6",
+      "level": "info"
+    },
+    {
+      "id": "log_mqpdh3to",
+      "timestamp": "2026-06-22T15:30:38.364Z",
+      "actor": "admin",
+      "action": "login_success",
+      "target": "admin_auth",
+      "details": "Admin logged in",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjms2w3",
+      "timestamp": "2026-06-18T15:04:29.859Z",
+      "actor": "admin",
+      "action": "login_success",
+      "target": "admin_auth",
+      "details": "Admin logged in",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjmn47x",
+      "timestamp": "2026-06-18T15:00:38.301Z",
+      "actor": "admin",
+      "action": "login_success",
+      "target": "admin_auth",
+      "details": "Admin logged in",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjm7h0a",
+      "timestamp": "2026-06-18T14:48:28.378Z",
+      "actor": "admin",
+      "action": "login_success",
+      "target": "admin_auth",
+      "details": "Admin logged in",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjm6b88",
+      "timestamp": "2026-06-18T14:47:34.232Z",
+      "actor": "admin",
+      "action": "logout",
+      "target": "admin_auth",
+      "details": "Admin logged out",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjm206r",
+      "timestamp": "2026-06-18T14:44:13.299Z",
+      "actor": "admin",
+      "action": "login_success",
+      "target": "admin_auth",
+      "details": "Admin logged in",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjm08bh",
+      "timestamp": "2026-06-18T14:42:50.525Z",
+      "actor": "admin",
+      "action": "logout",
+      "target": "admin_auth",
+      "details": "Admin logged out",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjly3s7",
+      "timestamp": "2026-06-18T14:41:11.335Z",
+      "actor": "admin",
+      "action": "login_success",
+      "target": "admin_auth",
+      "details": "Admin logged in",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjlxe6t",
+      "timestamp": "2026-06-18T14:40:38.165Z",
+      "actor": "admin@arabiabeyond",
+      "action": "login_failed",
+      "target": "admin_auth",
+      "details": "Failed login attempt for \"admin@arabiabeyond\"",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjlxdhs",
+      "timestamp": "2026-06-18T14:40:37.264Z",
+      "actor": "admin@arabiabeyond",
+      "action": "login_failed",
+      "target": "admin_auth",
+      "details": "Failed login attempt for \"admin@arabiabeyond\"",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjlwgx8",
+      "timestamp": "2026-06-18T14:39:55.052Z",
+      "actor": "admin",
+      "action": "login_failed",
+      "target": "admin_auth",
+      "details": "Failed login attempt for \"admin\"",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjlqct0",
+      "timestamp": "2026-06-18T14:35:09.780Z",
+      "actor": "admin",
+      "action": "login_success",
+      "target": "admin_auth",
+      "details": "Admin logged in",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjlqaa4",
+      "timestamp": "2026-06-18T14:35:06.508Z",
+      "actor": "admin",
+      "action": "login_success",
+      "target": "admin_auth",
+      "details": "Admin logged in",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjceb3x",
+      "timestamp": "2026-06-18T10:13:51.165Z",
+      "actor": "system",
+      "action": "ticket_queued",
+      "target": "4PB76912999329738",
+      "details": "Booking enqueued. Issuance at: 2026-06-22T10:13:51.160Z",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjcaae9",
+      "timestamp": "2026-06-18T10:10:43.617Z",
+      "actor": "system",
+      "action": "ticket_queued",
+      "target": "97W51886XD3010843",
+      "details": "Booking enqueued. Issuance at: 2026-06-18T10:10:44.564Z",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjbdo4q",
+      "timestamp": "2026-06-18T09:45:21.770Z",
+      "actor": "system",
+      "action": "ticket_queued",
+      "target": "57P140131A9499210",
+      "details": "Booking enqueued. Issuance at: 2026-06-22T09:45:21.552Z",
+      "level": "info"
+    },
+    {
+      "id": "log_mqjb1zts",
+      "timestamp": "2026-06-18T09:36:17.056Z",
+      "actor": "system",
+      "action": "ticket_queued",
+      "target": "1L6841322J102853J",
+      "details": "Booking enqueued. Issuance at: 2026-06-18T09:36:18.021Z",
+      "level": "info"
+    },
+    {
+      "id": "log_mmg2li96",
+      "timestamp": "2026-03-07T08:37:22.986Z",
+      "actor": "admin",
+      "action": "logout",
+      "target": "admin_auth",
+      "details": "Admin logged out",
+      "level": "info"
+    },
+    {
+      "id": "log_mmg2klzc",
+      "timestamp": "2026-03-07T08:36:41.160Z",
+      "actor": "admin",
+      "action": "login_success",
+      "target": "admin_auth",
+      "details": "Admin logged in",
+      "level": "info"
+    },
+    {
+      "id": "log_mmg2j3mp",
+      "timestamp": "2026-03-07T08:35:30.726Z",
+      "actor": "admin",
+      "action": "login_failed",
+      "target": "admin_auth",
+      "details": "Failed login attempt for \"admin\"",
+      "level": "info"
+    },
+    {
+      "id": "log_seed_1",
+      "timestamp": "2026-03-01T00:00:00Z",
+      "actor": "system",
+      "action": "system_init",
+      "target": "admin_panel",
+      "details": "Admin panel initialized with default data",
+      "level": "info"
+    }
+  ],
+  "analytics": {
+    "totalBookings": 1247,
+    "totalRevenue": 589340,
+    "activeAlerts": 83,
+    "loyaltyMembers": 412,
+    "monthlyBookings": [
+      120,
+      145,
+      132,
+      167,
+      189,
+      210,
+      195,
+      178,
+      201,
+      223,
+      187,
+      0
+    ],
+    "topRoutes": [
+      {
+        "route": "RUH → DXB",
+        "count": 234
+      },
+      {
+        "route": "RUH → LHR",
+        "count": 189
+      },
+      {
+        "route": "JED → IST",
+        "count": 156
+      },
+      {
+        "route": "RUH → CAI",
+        "count": 142
+      },
+      {
+        "route": "DMM → DXB",
+        "count": 98
+      }
+    ],
+    "revenueByMonth": [
+      45200,
+      52300,
+      48700,
+      61200,
+      72400,
+      81300,
+      74800,
+      68500,
+      77200,
+      85600,
+      72100,
+      0
+    ]
+  }
+}
